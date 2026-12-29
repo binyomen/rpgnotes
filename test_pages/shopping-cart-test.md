@@ -37,5 +37,6 @@ shopping:
 | <shopping-item cost="15">Small Knife</shopping-item>                                                          |  15 gp |
 | <shopping-item cost="5">Tinderbox</shopping-item>                                                             |   5 gp |
 | <shopping-item cost="0.5">Torch (1 small hand torch, lasts 1 hour, cannot be relit after use)</shopping-item> |   5 sp |
+| <shopping-item cost="0">Water (cup)</shopping-item>                                                           |   0 gp |
 | <shopping-item cost="2">Waterskin</shopping-item>                                                             |   2 gp |
 | <shopping-item cost="100">Vial</shopping-item>                                                                | 100 gp |

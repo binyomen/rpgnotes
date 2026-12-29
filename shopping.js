@@ -229,6 +229,10 @@ class Currency {
     }
 
     formatCostByUnits(cost) {
+        if (cost === 0) {
+            return `0${this.baseUnit}`;
+        }
+
         const costByUnits = [];
         this.#currency.units.slice(0, -1).forEach(unit => {
             if (cost >= unit.threshold && cost >= unit.value) {
@@ -464,11 +468,7 @@ class ShoppingCart extends HTMLElement {
                 clearButton.disabled = true;
             }
 
-            if (cartUpdate.cost === 0) {
-                totalSpan.textContent = `0${currency.baseUnit}`;
-            } else {
-                totalSpan.textContent = currency.formatCostByUnits(cartUpdate.cost);
-            }
+            totalSpan.textContent = currency.formatCostByUnits(cartUpdate.cost);
         });
     }
 }
